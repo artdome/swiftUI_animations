@@ -25,6 +25,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 9 | 🪙 **Decision Coin** | [`DecisionCoin/DecisionCoinView.swift`](DecisionCoin/DecisionCoinView.swift) | A 3D coin with your two options on it, like `DecisionCoinView(sideA: "PIZZA", sideB: "SUSHI")`. Tap to flip, the side that lands up wins the argument |
 | 10 | ❄️ **Snowflakes** | [`Snowflakes/SnowflakeView.swift`](Snowflakes/SnowflakeView.swift) | Winter night. Tap and a brand new snowflake grows under your finger: 6 identical arms, but a random design every time. Then it drifts down and melts into the snow |
 | 11 | 🔦 **Sky Beam** | [`SkyBeam/SkyBeamView.swift`](SkyBeam/SkyBeamView.swift) | Snowy forest at night from above. Touch and a beam of light hits from the sky, drag and it follows your finger while the tree shadows swing away from it |
+| 12 | 🎄 **Advent Calendar** | [`AdventCalendar/AdventCalendarView.swift`](AdventCalendar/AdventCalendarView.swift) | 24 doors with shuffled numbers and a twinkling garland. Today's door glows. Tap a door, it swings open and one of 8 surprises pops out |
 
 ---
 
@@ -39,7 +40,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView()
         }
     }
 }
