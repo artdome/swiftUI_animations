@@ -27,6 +27,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 11 | 🔦 **Sky Beam** | [`SkyBeam/SkyBeamView.swift`](SkyBeam/SkyBeamView.swift) | Snowy forest at night from above. Touch and a beam of light hits from the sky, drag and it follows your finger while the tree shadows swing away from it |
 | 12 | 🎄 **Advent Calendar** | [`AdventCalendar/AdventCalendarView.swift`](AdventCalendar/AdventCalendarView.swift) | 24 doors with shuffled numbers and a twinkling garland. Today's door glows. Tap a door, it swings open and one of 8 surprises pops out |
 | 13 | ❄️ **Snow Globe** | [`SnowGlobe/SnowGlobeView.swift`](SnowGlobe/SnowGlobeView.swift) | A tiny snowy village in a glass globe. Shake your iPhone (or tap) and the snow swirls up, then slowly settles. CoreMotion + haptics |
+| 14 | 🎄 **Tree Lights** | [`TreeLights/TreeLightsView.swift`](TreeLights/TreeLightsView.swift) | A Christmas tree with a garland of ~80 glowing bulbs. Tap to switch between 4 modes: cozy, classic, chase and rainbow party. The new mode runs down from the star |
 
 ---
 
@@ -41,7 +42,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView()
         }
     }
 }
