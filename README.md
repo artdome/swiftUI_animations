@@ -30,6 +30,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 14 | 🎄 **Tree Lights** | [`TreeLights/TreeLightsView.swift`](TreeLights/TreeLightsView.swift) | A Christmas tree with a garland of ~80 glowing bulbs. Tap to switch between 4 modes: cozy, classic, chase and rainbow party. The new mode runs down from the star |
 | 15 | 🥾 **Mikołajki Window** | [`MikolajkiWindow/MikolajkiWindowView.swift`](MikolajkiWindow/MikolajkiWindowView.swift) | A frozen window for Mikołajki (6 December). Wipe the frost with your finger and it slowly grows back. Wipe enough and Mikołaj fills the boot on the windowsill |
 | 16 | 🎁 **Gift Wheel** | [`GiftWheel/GiftWheelView.swift`](GiftWheel/GiftWheelView.swift) | Can't decide on a gift? Tap to spin. The pointer flaps on every peg, you feel each tick, and the pick pops up when it stops |
+| 17 | 🌌 **Northern Lights** | [`NorthernLights/NorthernLightsView.swift`](NorthernLights/NorthernLightsView.swift) | Aurora curtains over a frozen lake with a reflection. Drag across the sky to turn them from green to pink and make them flare up |
 
 ---
 
@@ -44,7 +45,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView()
         }
     }
 }
