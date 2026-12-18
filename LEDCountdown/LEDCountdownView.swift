@@ -51,7 +51,7 @@ struct LEDCountdownView: View {
     // MARK: - What the board shows
 
     /// Colour of each LED (nil = off) for one screen at time t.
-    static func board(screen: Int, t: Double, daysLeft: Int) -> [[(Double, Double, Double)?]] {
+    static func board(screen: Int, t: Double, since: Double, daysLeft: Int) -> [[(Double, Double, Double)?]] {
         var b = Array(repeating: Array<(Double, Double, Double)?>(repeating: nil, count: cols), count: rows)
         let red = (1.0, 0.15, 0.12), green = (0.15, 1.0, 0.35), gold = (1.0, 0.75, 0.15), white = (1.0, 0.95, 0.85)
 
@@ -74,7 +74,7 @@ struct LEDCountdownView: View {
                 stamp(&b, number, row: 7, scale: scale, color: gold)
                 stamp(&b, daysLeft == 1 ? "DAY" : "DAYS", row: 37, scale: 1, color: white)
             }
-            marquee(&b, "TILL CHRISTMAS * ", row: 44, t: t, speed: 9, scale: 1, color: green)
+            marquee(&b, "TILL CHRISTMAS * ", row: 44, t: since, speed: 14, scale: 1, color: green)
             // twinkling snow pixels
             for k in 0..<10 {
                 let r = 2 + (k * 7) % 4, c = 2 + (k * 11) % (cols - 4)
@@ -83,13 +83,16 @@ struct LEDCountdownView: View {
         case 1:
             stamp(&b, "GIFTS", row: 6, scale: 1, color: white)
             if Int(t * 3) % 2 == 0 { stamp(&b, "0", row: 16, scale: 4, color: red) }
-            marquee(&b, "BOUGHT SO FAR  ", row: 44, t: t, speed: 9, scale: 1, color: gold)
+            marquee(&b, "BOUGHT SO FAR  ", row: 44, t: since, speed: 14, scale: 1, color: gold)
         default:
-            // Panic: random flicker everywhere and a big scrolling warning
+            // Panic: random flicker everywhere and a blinking warning
             for r in 2..<(rows - 2) {
-                for c in 2..<(cols - 2) where hash(r, c, Int(t * 15)) < 0.06 { b[r][c] = red }
+                for c in 2..<(cols - 2) where hash(r, c, Int(t * 15)) < 0.04 { b[r][c] = red }
             }
-            marquee(&b, "PANIC MODE!  ", row: 15, t: t, speed: 22, scale: 3, color: Int(t * 6) % 2 == 0 ? red : gold)
+            let flash = Int(t * 5) % 2 == 0
+            stamp(&b, "PANIC", row: 10, scale: 1, color: flash ? white : gold)
+            stamp(&b, "MODE", row: 20, scale: 1, color: flash ? gold : white)
+            stamp(&b, "!!!", row: 31, scale: 2, color: flash ? red : white)
         }
         return b
     }
@@ -156,9 +159,9 @@ struct LEDCountdownView: View {
                      with: .linearGradient(Gradient(colors: [Color(white: 0.22), Color(white: 0.08)]), startPoint: CGPoint(x: 0, y: oy), endPoint: CGPoint(x: 0, y: oy + bh)))
         context.fill(Path(CGRect(x: ox - pitch * 0.4, y: oy - pitch * 0.4, width: bw + pitch * 0.8, height: bh + pitch * 0.8)), with: .color(.black))
 
-        let current = Self.board(screen: screen, t: t, daysLeft: daysLeft(now))
         let since = now.timeIntervalSince(switchedAt)
-        let old = since < 0.4 ? Self.board(screen: previous, t: t, daysLeft: daysLeft(now)) : nil
+        let current = Self.board(screen: screen, t: t, since: since, daysLeft: daysLeft(now))
+        let old = since < 0.4 ? Self.board(screen: previous, t: t, since: since + 100, daysLeft: daysLeft(now)) : nil
         let front = since / 0.35 * Double(cols)         // sweep position in columns
 
         func led(_ r: Int, _ c: Int) -> (Double, Double, Double)? {
