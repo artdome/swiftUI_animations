@@ -35,6 +35,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 19 | 🔥 **Fireplace** | [`Fireplace/FireplaceView.swift`](Fireplace/FireplaceView.swift) | A cosy fireplace and a marshmallow on a stick. Drag it over the fire: white, golden, brown... and then it catches fire. Tap for a fresh one |
 | 20 | 🎁 **Surprise Box** | [`SurpriseBox/SurpriseBoxView.swift`](SurpriseBox/SurpriseBoxView.swift) | A gift box that shakes harder with every tap. On the third tap the lid flies off, confetti bursts out and the gift rises in a glow |
 | 21 | 🎄 **LED Countdown** | [`LEDCountdown/LEDCountdownView.swift`](LEDCountdown/LEDCountdownView.swift) | An LED dot-matrix board counting the real days to Christmas, with chase lights and scrolling text. Tap for the gift tracker and PANIC MODE |
+| 22 | 🎁 **Gift Wrap** | [`GiftWrap/GiftWrapView.swift`](GiftWrap/GiftWrapView.swift) | Wrapping a gift in my head vs in real life: neat folds and a popping bow, or crumpled paper, tape everywhere and a bow that slides off. Tap to switch |
 
 ---
 
@@ -49,7 +50,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView()
         }
     }
 }
