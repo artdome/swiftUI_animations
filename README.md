@@ -37,6 +37,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 21 | 🎄 **LED Countdown** | [`LEDCountdown/LEDCountdownView.swift`](LEDCountdown/LEDCountdownView.swift) | An LED dot-matrix board counting the real days to Christmas, with chase lights and scrolling text. Tap for the gift tracker and PANIC MODE |
 | 22 | 🎁 **Gift Wrap** | [`GiftWrap/GiftWrapView.swift`](GiftWrap/GiftWrapView.swift) | Wrapping a gift in my head vs in real life: neat folds and a popping bow, or crumpled paper, tape everywhere and a bow that slides off. Tap to switch |
 | 23 | 🎄 **Tree Decorate** | [`TreeDecorate/TreeDecorateView.swift`](TreeDecorate/TreeDecorateView.swift) | Tap to drop baubles onto the tree, they land and swing on their hooks. Garlands and a crooked star appear as you go. Press and hold to shake it all off |
+| 24 | 🦌 **Santa Sleigh** | [`SantaSleigh/SantaSleighView.swift`](SantaSleigh/SantaSleighView.swift) | Santa's sleigh flies across the full moon with Rudolph's glowing nose. Tap and he swoops low, drops gifts down the chimneys and the windows light up |
 
 ---
 
@@ -51,7 +52,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView(), SantaSleighView()
         }
     }
 }
