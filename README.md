@@ -41,6 +41,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 25 | ☃️ **Snowball Window** | [`SnowballWindow/SnowballWindowView.swift`](SnowballWindow/SnowballWindowView.swift) | A kid behind the snowman throws snowballs at your window. Tap where it should hit, it splats and slides down. Double-tap for the giant one |
 | 26 | 🐱 **Cat Box** | [`CatBox/CatBoxView.swift`](CatBox/CatBoxView.swift) | A fancy new cat bed and an empty cardboard box. Tap the bed: the cat sniffs it and jumps into the box. Tap the box to make it peek out |
 | 27 | 🏠 **Gingerbread** | [`Gingerbread/GingerbreadView.swift`](Gingerbread/GingerbreadView.swift) | Building a gingerbread house, Pinterest vs mine: neat icing and gumdrops, or blobs, a sliding roof and a total collapse. Tap to switch |
+| 28 | 🎯 **Resolution Picker** | [`ResolutionPicker/ResolutionPickerView.swift`](ResolutionPicker/ResolutionPickerView.swift) | Let the app pick your New Year's resolution: a highlight runs across a fan of cards, ticks, slows down and the pick flies to the centre with confetti. Tap to reroll |
 
 ---
 
@@ -55,7 +56,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView(), SantaSleighView(), SnowballWindowView(), CatBoxView(), GingerbreadView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView(), SantaSleighView(), SnowballWindowView(), CatBoxView(), GingerbreadView(), ResolutionPickerView()
         }
     }
 }
