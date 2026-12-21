@@ -44,6 +44,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 | 28 | 🎯 **Resolution Picker** | [`ResolutionPicker/ResolutionPickerView.swift`](ResolutionPicker/ResolutionPickerView.swift) | Let the app pick your New Year's resolution: a highlight runs across a fan of cards, ticks, slows down and the pick flies to the centre with confetti. Tap to reroll |
 | 29 | 📅 **Tear-off Calendar** | [`TearOffCalendar/TearOffCalendarView.swift`](TearOffCalendar/TearOffCalendarView.swift) | A tear-off wall calendar starting on 1 January. Tap to tear off a day, hold and the pages fly off faster and faster while the clock spins |
 | 30 | ✨ **Sparkler** | [`Sparkler/SparklerView.swift`](Sparkler/SparklerView.swift) | Write with a sparkler: drag your finger and a glowing light trail follows the burning tip and its sparks, then fades out like a long exposure photo |
+| 31 | 🎆 **Fireworks** | [`Fireworks/FireworksView.swift`](Fireworks/FireworksView.swift) | New Year fireworks over a city: tap the sky to launch peonies, rings and crackling bursts. Shows the real countdown to midnight, big digits in the last 10 seconds and a finale |
 
 ---
 
@@ -58,7 +59,7 @@ Made by the developer of **[Randomaker](https://apps.apple.com/lv/app/randomaker
 struct MyApp: App {
     var body: some Scene {
         WindowGroup {
-            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView(), SantaSleighView(), SnowballWindowView(), CatBoxView(), GingerbreadView(), ResolutionPickerView(), TearOffCalendarView(), SparklerView()
+            DiceExplosionView()      // or RainbowTornadoView(), RetroDisplaysGallery(), StormSkyView(), HauntedHouseView(), GaltonBoardView(), SlotMachineView(), CrackedGlassView(), DecisionCoinView(), SnowflakeView(), SkyBeamView(), AdventCalendarView(), SnowGlobeView(), TreeLightsView(), MikolajkiWindowView(), GiftWheelView(), NorthernLightsView(), SecretSantaView(), FireplaceView(), SurpriseBoxView(), LEDCountdownView(), GiftWrapView(), TreeDecorateView(), SantaSleighView(), SnowballWindowView(), CatBoxView(), GingerbreadView(), ResolutionPickerView(), TearOffCalendarView(), SparklerView(), FireworksView()
         }
     }
 }
